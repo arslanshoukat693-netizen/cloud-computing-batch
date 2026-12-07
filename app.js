@@ -9,7 +9,12 @@ app.use(express.urlencoded({ extended: true }));
 
 // Routes
 app.get('/', (req, res) => {
-  res.send('Express server is running');
+  res.send('Express server is slowly running');
+});
+
+// Routes
+app.get('/Signup', (req, res) => {
+  res.send('Express server is signup running');
 });
 
 app.get('/api/health', (req, res) => {
